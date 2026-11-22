@@ -186,6 +186,7 @@ nav:
       - 2.11 Common Algorithms:
           - 2.11.1 Searching: ca102-intro-to-programming/2-11-common-algorithms/2-11-1-searching.md
           - 2.11.2 Sorting: ca102-intro-to-programming/2-11-common-algorithms/2-11-2-sorting.md
+          - 2.11.3 Benefits and drwabacks: ca102-intro-to-programming/2-11-common-algorithms/2-11-3-analysis-search-sort.md
           - 2.11.4 Comparing Algorithms: ca102-intro-to-programming/2-11-common-algorithms/2-11-4-metrics-compare-algorithms.md
           - 2.11.5 Choosing Algorithms: ca102-intro-to-programming/2-11-common-algorithms/2-11-5-choosing-algorithms.md
           - 2.11.6 Select search algorithm: ca102-intro-to-programming/2-11-common-algorithms/2-11-6-suitability-search-algorithms.md
