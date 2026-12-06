@@ -1,4 +1,4 @@
-# 2.12.4 
+# 2.12.4
 
 ## Test Data and Test Plan
 
@@ -7,10 +7,17 @@ New or significantly changed in this specification
 
 ---
 
-## Purpose of Test Data and Test Plans  
+## Purpose of Test Data and Test Plans
 
-**Test data** and **test plans** are used to ensure a solution is tested systematically and thoroughly.  
-They support:  
+**Test data** and **test plans** are used to ensure a solution is tested systematically and thoroughly.
+
+[![Taxtook resource](../../assets/icons/textbook_page.svg){width="256"}](../../textbook/ca02/2-12-4-test-data-and-test-plan-learn.md)
+
+This section covers linear search and binary search algorithms, how each operates, and when they are applied in digital software development.
+
+![Revision](../../assets/icons/revision_lists_256x40.svg){width="256"}
+
+### They support
 
 - verification of correct behaviour
 - identification of defects
@@ -20,48 +27,48 @@ They support:
 
 ## 2.12.4.1 Types of Test Data
 
-### {==Valid Test Data==}  
+### {==Valid Test Data==}
 
 **Definition:**  
 Data that meets all validation rules.
 
-**Purpose:**  
+**Purpose:**
 
 - confirm the system accepts correct input
 - verify normal operation
 
-**Used when:**  
+**Used when:**
 
 - checking expected behaviour under normal conditions
 
 ---
 
-### {==Invalid Test Data==}  
+### {==Invalid Test Data==}
 
 **Definition:**  
 Data that breaks one or more validation rules.
 
-**Purpose:**  
+**Purpose:**
 
 - confirm the system rejects incorrect input
 - verify error handling
 
-**Used when:**  
+**Used when:**
 
 - testing input validation
 
 ---
 
-### {==Boundary Test Data==} 
+### {==Boundary Test Data==}
 
 **Definition:**  
 Data at the limits of acceptable values.
 
-**Purpose:**  
+**Purpose:**
 
 - identify errors at input boundaries
 
-**Used when:**  
+**Used when:**
 
 - values have defined minimums or maximums
 
@@ -69,16 +76,16 @@ Data at the limits of acceptable values.
 
 ### {==Erroneous Test Data==}
 
-**Definition:**  
+**Definition:**
 
 Data that is of the wrong type or format.
 
-**Purpose:**  
+**Purpose:**
 
 - test robustness against unexpected input
 - verify defensive handling
 
-**Used when:**  
+**Used when:**
 
 - testing system resilience
 
@@ -86,13 +93,13 @@ Data that is of the wrong type or format.
 
 ## 2.12.4.2 Creating Test Data
 
-Creating test data involves:  
+Creating test data involves:
 
 - identifying validation rules
 - selecting representative values
 - ensuring all input conditions are covered
 
-Effective test data:  
+Effective test data:
 
 - covers normal, abnormal, and extreme cases
 - aligns directly with system requirements
@@ -102,10 +109,10 @@ Effective test data:
 
 ## 2.12.4.3 Test Plan: Steps and Structure
 
-### Purpose of a Test Plan  
+### Purpose of a Test Plan
 
 A **test plan** defines how testing will be carried out.  
-It ensures testing is:  
+It ensures testing is:
 
 - structured
 - traceable
@@ -134,9 +141,9 @@ A test plan includes:
 
 ---
 
-## When Test Plans Are Used  
+## When Test Plans Are Used
 
-Test plans are used:  
+Test plans are used:
 
 - before and during testing
 - to guide testers
@@ -146,9 +153,9 @@ They support accountability and quality assurance.
 
 ---
 
-## Exam Focus  
+## Exam Focus
 
-You should be able to:  
+You should be able to:
 
 - define valid, invalid, boundary, and erroneous test data
 - explain how test data is created
@@ -156,4 +163,4 @@ You should be able to:
 - explain when test plans are used
 
 !!! tip "Exam tip"
-    Marks are often awarded for **linking test data types to validation and explaining how test plans ensure structured testing**, not just listing components.
+Marks are often awarded for **linking test data types to validation and explaining how test plans ensure structured testing**, not just listing components.

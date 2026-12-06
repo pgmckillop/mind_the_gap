@@ -192,9 +192,9 @@ nav:
           - 2.11.6 Select search algorithm: ca102-intro-to-programming/2-11-common-algorithms/2-11-6-suitability-search-algorithms.md
           - 2.11.7 Select sort algorithm: ca102-intro-to-programming/2-11-common-algorithms/2-11-7-suitability-sort-algorithms.md
       - 2.12 Testing:
-          - 2.12.1.1 Testing components: ca102-intro-to-programming/2-12-testing/2-12-1-1-testing-components.md
-          - 2.12.2.1 Testing Methods: ca102-intro-to-programming/2-12-testing/2-12-2-1-testing-methods.md
-          - 2.12.3.1 Automation Methods: ca102-intro-to-programming/2-12-testing/2-12-3-1-automation-methods.md
+          - 2.12.1 Testing components: ca102-intro-to-programming/2-12-testing/2-12-1-1-testing-components.md
+          - 2.12.2 Testing Methods: ca102-intro-to-programming/2-12-testing/2-12-2-1-testing-methods.md
+          - 2.12.3 Automation Methods: ca102-intro-to-programming/2-12-testing/2-12-3-1-automation-methods.md
           - 2.12.4 Test Data Plan: ca102-intro-to-programming/2-12-testing/2-12-4-test-data-plan.md
 
   - 3 EMI:

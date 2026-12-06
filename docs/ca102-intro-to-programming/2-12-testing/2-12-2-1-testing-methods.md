@@ -1,247 +1,249 @@
-# 2.12 
+# 2.12
 
 ## Testing
 
 ![New Content](../../assets/icons/introduced.svg){ width="256" }  
 New or significantly changed in this specification
 
-## 2.12.2.1 Testing methods  
+## 2.12.2.1 Testing methods
 
 Testing methods are structured approaches used to evaluate software solutions to identify defects, verify behaviour and assess suitability before deployment. Each method has a specific purpose and is used at different stages of development.
 
-**{==Concept testing==}**  
+[![Taxtook resource](../../assets/icons/textbook_page.svg){width="256"}](../../textbook/ca02/2-12-2-testing-methods-learn.md)
+
+This section covers linear search and binary search algorithms, how each operates, and when they are applied in digital software development.
+
+![Revision](../../assets/icons/revision_lists_256x40.svg){width="256"}
+
+**{==Concept testing==}**
 
 Testing carried out to evaluate ideas or proposed solutions before development.  
-**Purpose:**  
+**Purpose:**
 
-- to assess feasibility and suitability at an early stage.  
+- to assess feasibility and suitability at an early stage.
 
-**Benefits:**  
+**Benefits:**
 
-- identifies unsuitable ideas early  
-- reduces wasted development effort  
+- identifies unsuitable ideas early
+- reduces wasted development effort
 
-**Drawbacks:**  
+**Drawbacks:**
 
-- limited detail available  
+- limited detail available
 - does not identify implementation defects.
 
 ---
 
-**{==Unit testing==}**  
+**{==Unit testing==}**
 
-Testing of individual units or components in isolation.  
+Testing of individual units or components in isolation.
 
-**Purpose:**  
-- to verify that each unit functions correctly on its own.  
+**Purpose:**
 
-**Benefits:**  
+- to verify that each unit functions correctly on its own.
 
-- isolates faults to specific components  
-- simplifies debugging  
+**Benefits:**
 
-**Drawbacks:**  
+- isolates faults to specific components
+- simplifies debugging
 
-- does not test interaction between components  
+**Drawbacks:**
+
+- does not test interaction between components
 - may miss system-level issues.
 
 ---
 
-**{==Boundary testing==}**  
+**{==Boundary testing==}**
 
-Testing data values at the limits of acceptable ranges.  
+Testing data values at the limits of acceptable ranges.
 
-**Purpose:**  
+**Purpose:**
 
-- to identify errors at data boundaries.  
+- to identify errors at data boundaries.
 
-**Benefits:**  
+**Benefits:**
 
-- effective at detecting edge-case defects  
-- improves robustness  
+- effective at detecting edge-case defects
+- improves robustness
 
-**Drawbacks:**  
+**Drawbacks:**
 
-- limited coverage of internal logic  
+- limited coverage of internal logic
 - relies on accurate identification of boundaries.
 
 ---
 
-**{==Integration testing==}**  
+**{==Integration testing==}**
 
-Testing combined components after unit testing.  
+Testing combined components after unit testing.
 
-**Purpose:**  
+**Purpose:**
 
-- to verify that components work together correctly.  
+- to verify that components work together correctly.
 
-**Benefits:**  
+**Benefits:**
 
-- identifies interface and communication issues  
-- validates combined behaviour  
+- identifies interface and communication issues
+- validates combined behaviour
 
-**Drawbacks:**  
+**Drawbacks:**
 
-- faults may be harder to trace  
+- faults may be harder to trace
 - requires completed components.
 
 ---
 
-**{==Performance testing==}**  
+**{==Performance testing==}**
 
-Testing system behaviour under expected conditions.  
+Testing system behaviour under expected conditions.
 
-**Purpose:**  
+**Purpose:**
 
-- to assess speed, responsiveness and stability.  
+- to assess speed, responsiveness and stability.
 
-**Benefits:**  
+**Benefits:**
 
-- identifies performance bottlenecks  
-- supports reliability assessment  
-- 
-**Drawbacks:**  
+- identifies performance bottlenecks
+- supports reliability assessment
+- **Drawbacks:**
 
-- requires representative conditions  
+- requires representative conditions
 - may need specialised tools.
 
 ---
 
-**{==System testing==}**  
+**{==System testing==}**
 
-Testing the complete system as a whole.  
+Testing the complete system as a whole.
 
 **Purpose:**  
--to verify that the full solution meets requirements.  
+-to verify that the full solution meets requirements.
 
-**Benefits:**  
+**Benefits:**
 
-- validates end-to-end functionality  
-- identifies system-level issues  
+- validates end-to-end functionality
+- identifies system-level issues
 
-**Drawbacks:**  
+**Drawbacks:**
 
-- faults may be costly to fix  
+- faults may be costly to fix
 - issues can be difficult to isolate.
 
 ---
 
-**{==Acceptance testing==}**  
+**{==Acceptance testing==}**
 
-Testing carried out to confirm the solution meets user or business requirements.  
+Testing carried out to confirm the solution meets user or business requirements.
 
-**Purpose:**  
+**Purpose:**
 
-- to determine readiness for release.  
+- to determine readiness for release.
 
-**Benefits:**  
+**Benefits:**
 
-- confirms suitability for intended use  
-- supports formal approval  
-- 
-**Drawbacks:**  
+- confirms suitability for intended use
+- supports formal approval
+- **Drawbacks:**
 
-- issues found late in development  
+- issues found late in development
 - limited focus on internal quality.
 
 ---
 
-**{==Usability testing==}**  
+**{==Usability testing==}**
 
-Testing focused on ease of use and user interaction.  
+Testing focused on ease of use and user interaction.
 
-**Purpose:**  
+**Purpose:**
 
-- to assess how effectively users can interact with the system.  
+- to assess how effectively users can interact with the system.
 
-**Benefits:**  
+**Benefits:**
 
-- improves user experience  
-- identifies accessibility and interaction issues  
-- 
-**Drawbacks:**  
+- improves user experience
+- identifies accessibility and interaction issues
+- **Drawbacks:**
 
-- subjective results  
+- subjective results
 - may require representative users.
 
 ---
 
-**{==Regression testing==}**  
+**{==Regression testing==}**
 
-Testing performed after changes to ensure existing functionality still works.  
+Testing performed after changes to ensure existing functionality still works.
 
 **Purpose:**  
--to detect unintended side effects of changes.  
+-to detect unintended side effects of changes.
 
-**Benefits:**  
+**Benefits:**
 
-- maintains system stability  
-- protects existing functionality  
+- maintains system stability
+- protects existing functionality
 
-**Drawbacks:**  
+**Drawbacks:**
 
-- time-consuming  
+- time-consuming
 - may require automation for efficiency.
 
 ---
 
-**{==Load/stress testing==}**  
+**{==Load/stress testing==}**
 
-Testing system behaviour under high or extreme demand.  
+Testing system behaviour under high or extreme demand.
 
 **Purpose:**  
--to assess reliability and limits of operation.  
+-to assess reliability and limits of operation.
 
-**Benefits:**  
+**Benefits:**
 
-- identifies capacity limits  
-- supports resilience planning  
+- identifies capacity limits
+- supports resilience planning
 
-**Drawbacks:**  
+**Drawbacks:**
 
-- requires specialised environments  
+- requires specialised environments
 - may not reflect typical use.
 
 ---
 
-**{==Closed box testing==}**  
+**{==Closed box testing==}**
 
-Testing without knowledge of internal structure.  
+Testing without knowledge of internal structure.
 
-**Purpose:** to assess functionality based on inputs and outputs only.  
+**Purpose:** to assess functionality based on inputs and outputs only.
 
-**Benefits:**  
+**Benefits:**
 
-- tester independence  
-- focuses on user-facing behaviour  
-- 
-**Drawbacks:**  
+- tester independence
+- focuses on user-facing behaviour
+- **Drawbacks:**
 
-- limited coverage of internal logic  
-- may miss hidden defects.  
+- limited coverage of internal logic
+- may miss hidden defects.
 
 ---
 
-**{==Open box testing==}**  
+**{==Open box testing==}**
 
-Testing with full knowledge of internal structure.  
+Testing with full knowledge of internal structure.
 
 **Purpose:**  
--to verify internal logic, paths and conditions.  
+-to verify internal logic, paths and conditions.
 
-**Benefits:**  
+**Benefits:**
 
-- thorough coverage of code  
-- identifies internal defects  
-- 
-**Drawbacks:**  
+- thorough coverage of code
+- identifies internal defects
+- **Drawbacks:**
 
-- requires technical expertise  
+- requires technical expertise
 - less representative of user behaviour.
 
-## Exam Focus  
+## Exam Focus
 
-You should be able to:  
+You should be able to:
 
 - Define testing methods
 - Explain the purpose of each testing method
@@ -250,4 +252,11 @@ You should be able to:
 - Make justified judgements about testing method suitability
 
 !!! tip "Exam tip"
-    Questions may require comparison or justification of testing methods. Responses should weigh benefits and drawbacks and justify suitability based on stage of development, risk and intended outcomes.
+Questions may require comparison or justification of testing methods. Responses should weigh benefits and drawbacks and justify suitability based on stage of development, risk and intended outcomes.
+
+- Compare benefits and drawbacks of different testing methods
+- Identify when each testing method is used
+- Make justified judgements about testing method suitability
+
+!!! tip "Exam tip"
+Questions may require comparison or justification of testing methods. Responses should weigh benefits and drawbacks and justify suitability based on stage of development, risk and intended outcomes.
