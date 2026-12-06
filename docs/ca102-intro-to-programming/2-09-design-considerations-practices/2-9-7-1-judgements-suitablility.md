@@ -1,4 +1,4 @@
-# 2.9.7 
+# 2.9.7
 
 ## Suitability of Programming Solutions
 
@@ -7,15 +7,21 @@ New or significantly changed in this specification
 
 ---
 
-## What This Topic Is About  
+## What This Topic Is About
+
+[![Taxtook resource](../../assets/icons/textbook_page.svg){width="256"}](../../textbook/ca02/2-9-7-judging-algorithm-suitability-learn.md)
+
+This section covers linear search and binary search algorithms, how each operates, and when they are applied in digital software development.
+
+![Revision](../../assets/icons/revision_lists_256x40.svg){width="256"}
 
 This topic focuses on **judging whether a programming solution is suitable** for a given problem.
 
-It goes beyond *whether the code works* and considers:  
+It goes beyond _whether the code works_ and considers:
 
 - how appropriate the solution is
 - whether it meets requirements
-- whether it is the *best* choice in context
+- whether it is the _best_ choice in context
 
 This topic is strongly **analytical and evaluative (AO3)**.
 
@@ -23,7 +29,7 @@ This topic is strongly **analytical and evaluative (AO3)**.
 
 ## What Makes a Solution Suitable?
 
-A suitable solution is one that:  
+A suitable solution is one that:
 
 - Meets the **user and system requirements**
 - Is **readable and maintainable**
@@ -35,54 +41,53 @@ A suitable solution is one that:
 
 ## Key Factors to Consider When Judging Suitability
 
-### Readability and Maintainability  
+### Readability and Maintainability
 
 - Clear variable and function names
 - Consistent coding conventions
 - Logical structure
 - Appropriate use of comments
 
-**Why this matters**  
+**Why this matters**
 
 - Code is easier to understand, debug, and update
 - Important in team-based development
 
 ---
 
-### Efficiency  
+### Efficiency
 
 - Uses reasonable processing time
 - Uses memory appropriately
 - Avoids unnecessary repetition or complexity
 
-**Why this matters**  
+**Why this matters**
 
 - Inefficient solutions may work but perform poorly at scale
 
 ---
 
-### Robustness  
+### Robustness
 
 - Handles unexpected or invalid input
 - Fails gracefully with clear error messages
 - Avoids crashes or undefined behaviour
 
-**Why this matters**  
+**Why this matters**
 
 - Improves reliability and user trust
 
 ---
 
-### Appropriateness of Constructs  
+### Appropriateness of Constructs
 
-- Correct choice of:  
-
+- Correct choice of:
   - selection (`if`, `match`)
   - iteration (`for`, `while`)
   - functions or procedures
   - data structures
 
-**Why this matters**  
+**Why this matters**
 
 - Different constructs are better suited to different problems
 
@@ -90,33 +95,33 @@ A suitable solution is one that:
 
 ## Comparative Judgement Examples
 
-### Example 1 — Loop Choice  
+### Example 1 — Loop Choice
 
 **Scenario:** Repeating a known number of times
 
 - `for` loop → **more suitable**
 - `while` loop → less suitable
 
-**Judgement**  
+**Judgement**
 
 A `for` loop is clearer and less error-prone when the number of iterations is known.
 
 ---
 
-### Example 2 — Selection Method  
+### Example 2 — Selection Method
 
 **Scenario:** Selecting from many fixed options
 
 - `match / case` → **more suitable**
 - Long `if / elif` chain → less suitable
 
-**Judgement**  
+**Judgement**
 
 `match / case` improves readability and maintainability when handling multiple fixed values.
 
 ---
 
-### Example 3 — Function Design  
+### Example 3 — Function Design
 
 **Scenario:** Reusing a calculation in multiple places
 
@@ -130,7 +135,7 @@ Using a function improves modularity and reduces duplication.
 
 ## Making a Judgement (Exam Technique)
 
-When asked to evaluate suitability, you should:  
+When asked to evaluate suitability, you should:
 
 1. Identify the **problem requirements**
 2. Describe the **solution used**
@@ -140,7 +145,7 @@ When asked to evaluate suitability, you should:
 
 ---
 
-## Common Exam Pitfalls 
+## Common Exam Pitfalls
 
 - Describing code without evaluating it
 - Saying a solution is “good” without justification
@@ -148,9 +153,9 @@ When asked to evaluate suitability, you should:
 
 ---
 
-## Exam Focus  
+## Exam Focus
 
-You should be able to:  
+You should be able to:
 
 - Judge whether a programming solution is suitable
 - Compare two possible solutions
@@ -158,4 +163,4 @@ You should be able to:
 - Link suitability to context and requirements
 
 !!! tip "Exam tip"
-  Higher-mark answers compare **alternatives** and clearly justify *why one solution is more suitable than another in context*.
+Higher-mark answers compare **alternatives** and clearly justify _why one solution is more suitable than another in context_.

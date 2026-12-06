@@ -5,10 +5,10 @@ description: Explain why software, hardware, data and interfaces should be check
 
 # 2.12.1 Testing components
 
-[![Open the revision reference](../../assets/icons/revision_lists_256x40.svg)](../../ca102-intro-to-programming/2-12-testing/2-12-1-1-testing-components.md)
+[![Open the revision reference](../../assets/icons/revision_lists_256x40.svg){width="256"}](../../ca102-intro-to-programming/2-12-testing/2-12-1-1-testing-components.md)
 
 !!! info "Learn and practise"
-    Read the explanations and **Worked examples**, then complete **Your turn** before opening **Check your answer**.
+Read the explanations and **Worked examples**, then complete **Your turn** before opening **Check your answer**.
 
     This page covers **2.12.1 Testing components**, including the detailed requirement numbered **2.12.1.1** in the specification. Testing methods are covered separately in the [testing methods revision reference](../../ca102-intro-to-programming/2-12-testing/2-12-2-1-testing-methods.md).
 
@@ -40,19 +40,19 @@ A **component** is a part of a solution with a defined role. **Integration** mea
 
 Testing a component separately means giving it controlled conditions and comparing its actual behaviour with an expected result. Where necessary, other parts can be represented by controlled inputs or test substitutes. A substitute supplies predictable behaviour so that the component being investigated can be checked more directly.
 
-| Reason | How separate checking helps | Example |
-|---|---|---|
-| Locate faults | Fewer interacting parts reduce uncertainty about where a failure originates. | Call the fee function directly before adding the booking screen. |
-| Correct faults earlier | A defect can be corrected before other parts depend on its incorrect behaviour. | Correct the calculation before connecting payment processing. |
-| Avoid misleading results | A faulty dependency can otherwise make a correct component appear faulty. | Verify the supplied quantity before blaming the reporting calculation. |
-| Check agreed expectations | Each part can be checked against its required inputs, outputs and behaviour. | Confirm that a booking request uses the agreed field names and value types. |
-| Improve reliability and quality | Evidence from several levels helps reveal faults before users depend on the service. | Check calculation, storage and reporting before accepting a live booking. |
-| Use development effort efficiently | Controlled checks can reduce repeated investigation across the whole solution. | Recheck a corrected function directly before repeating a longer booking workflow. |
+| Reason                             | How separate checking helps                                                          | Example                                                                           |
+| ---------------------------------- | ------------------------------------------------------------------------------------ | --------------------------------------------------------------------------------- |
+| Locate faults                      | Fewer interacting parts reduce uncertainty about where a failure originates.         | Call the fee function directly before adding the booking screen.                  |
+| Correct faults earlier             | A defect can be corrected before other parts depend on its incorrect behaviour.      | Correct the calculation before connecting payment processing.                     |
+| Avoid misleading results           | A faulty dependency can otherwise make a correct component appear faulty.            | Verify the supplied quantity before blaming the reporting calculation.            |
+| Check agreed expectations          | Each part can be checked against its required inputs, outputs and behaviour.         | Confirm that a booking request uses the agreed field names and value types.       |
+| Improve reliability and quality    | Evidence from several levels helps reveal faults before users depend on the service. | Check calculation, storage and reporting before accepting a live booking.         |
+| Use development effort efficiently | Controlled checks can reduce repeated investigation across the whole solution.       | Recheck a corrected function directly before repeating a longer booking workflow. |
 
 Testing requires effort itself. Its benefit is better evidence and earlier detection, not a guarantee that every fault will be found or that every project will take less time.
 
 !!! warning "Common mistake — a passed test proves the component is fault-free"
-    A pass shows that the observed result met the expectation **under the conditions tested**. Untested inputs, environments and interactions may still reveal faults.
+A pass shows that the observed result met the expectation **under the conditions tested**. Untested inputs, environments and interactions may still reveal faults.
 
 ## Software
 
@@ -63,7 +63,7 @@ Software checks investigate whether code performs its required role. Relevant be
 A controlled check supplies known input and states the expected result before execution. This provides a basis for deciding whether the observed behaviour is correct.
 
 !!! example "Worked example — a fee calculation"
-    The centre charges £8 per place. For three places, the expected fee is:
+The centre charges £8 per place. For three places, the expected fee is:
 
     ```text
     3 × £8 = £24
@@ -86,7 +86,7 @@ Hardware checks establish whether physical devices and their relevant connection
 Testing hardware helps distinguish a physical or connection problem from a software defect. A working device on one workstation does not establish that the intended deployment can use it correctly.
 
 !!! example "Worked example — checking the attendance printer"
-    Before connecting the reporting workflow, send a known test document from the intended workstation to the selected printer.
+Before connecting the reporting workflow, send a known test document from the intended workstation to the selected printer.
 
     Check that the job reaches the correct device and that the output is readable and complete. Record the device and relevant conditions.
 
@@ -101,7 +101,7 @@ Data is an input to the solution and an output of its processing. Correct code c
 Checks can examine whether required fields are present, values have appropriate types and ranges, identifiers are retained, and stored information can be retrieved without unintended changes.
 
 !!! example "Worked example — preserving a participant identifier"
-    A test participant has identifier `"00127"`. In this solution, the identifier is defined as text, and its leading zeros must be preserved.
+A test participant has identifier `"00127"`. In this solution, the identifier is defined as text, and its leading zeros must be preserved.
 
     Save a representative record, retrieve it and compare the identifier with the expected value `"00127"`.
 
@@ -110,7 +110,7 @@ Checks can examine whether required fields are present, values have appropriate 
     A correctly preserved identifier does not prove that every field or record is correct. Checks must also cover the other relevant data requirements.
 
 !!! warning "Common mistake — acceptable format guarantees factual accuracy"
-    A correctly formatted date can still be the wrong appointment date. Data checks need to reflect the requirements; a type or format check alone cannot establish that every value is factually correct.
+A correctly formatted date can still be the wrong appointment date. Data checks need to reflect the requirements; a type or format check alone cannot establish that every value is factually correct.
 
 ## Interfaces
 
@@ -121,7 +121,7 @@ An **interface** is a boundary through which parts of a solution exchange inform
 Check that the two sides agree about field names, types, formats, required values, returned results and error responses. Individually working components can still disagree at their boundary.
 
 !!! example "Worked example — a mismatched quantity field"
-    A booking service expects the field name `quantity`. The screen instead sends `places`.
+A booking service expects the field name `quantity`. The screen instead sends `places`.
 
     ```json
     {
@@ -154,7 +154,7 @@ The final service is the complete outcome delivered to the user. It combines sof
 Component checks take place before and during integration. A complete-service check takes place once the relevant parts are connected. The specification lists the resulting service alongside the other targets; this does not mean the complete final product can be checked in isolation before it has been assembled.
 
 !!! example "Worked example — a complete booking outcome"
-    Use a controlled test session with sufficient capacity. Book three places at £8 each.
+Use a controlled test session with sufficient capacity. Book three places at £8 each.
 
     | Stage | Expected evidence |
     |---|---|
@@ -170,7 +170,7 @@ Component checks take place before and during integration. A complete-service ch
     This complete workflow can reveal problems that successful individual checks did not expose, such as an incorrect field mapping or a report retrieving the wrong session.
 
 !!! warning "Common mistake — all components passed, so the service must work"
-    Components can work independently but fail when connected. Check the exchanges between them and the complete user outcome, including relevant failure and recovery behaviour.
+Components can work independently but fail when connected. Check the exchanges between them and the complete user outcome, including relevant failure and recovery behaviour.
 
 ## Use evidence to investigate a failure
 
@@ -179,7 +179,7 @@ Component checks take place before and during integration. A complete-service ch
 Separate checks provide reference points when a connected result is wrong. They help narrow the investigation rather than prove in advance which part is responsible.
 
 !!! example "Worked example — £24 becomes £16"
-    The function returns £24 when called directly with quantity `3` and price `8`. The attendance list nevertheless shows two places and £16.
+The function returns £24 when called directly with quantity `3` and price `8`. The attendance list nevertheless shows two places and £16.
 
     | Evidence to inspect | Question it helps answer |
     |---|---|
@@ -208,7 +208,7 @@ This is a useful progression, not a claim that development happens only once in 
 ## Your turn
 
 !!! question "Your turn — plan and interpret component checks"
-    A college equipment-loan service uses a barcode scanner, a loan application, stored equipment records and a receipt printer. A successful loan must associate the correct item with the correct student and issue one accurate receipt.
+A college equipment-loan service uses a barcode scanner, a loan application, stored equipment records and a receipt printer. A successful loan must associate the correct item with the correct student and issue one accurate receipt.
 
     **A. Choose checks**
 
@@ -223,7 +223,7 @@ This is a useful progression, not a claim that development happens only once in 
     A developer says: “Every function passed a test, so we can release the complete service without further testing.” Explain why this conclusion is not justified.
 
 ??? success "Check your answer — component checks"
-    **A. Possible checks**
+**A. Possible checks**
 
     | Target | Check | Expected result |
     |---|---|---|
@@ -252,13 +252,7 @@ This is a useful progression, not a claim that development happens only once in 
 5. Why must the resulting service be checked even after individual components pass?
 6. What should happen after a fault is corrected?
 
-??? success "Check your answer — understanding questions"
-    1. Controlled conditions and fewer interacting parts reduce the possible sources of a mismatch.
-    2. It can reveal a device, connection or configuration problem before that failure is mistaken for a software defect.
-    3. The software may correctly process values that are missing, incorrect or unsuitable for the intended task. The input still needs to meet its requirements.
-    4. Mismatched field names, types, formats or error responses between connected parts; for example, `places` being sent where `quantity` is required.
-    5. Interactions and complete user outcomes are not established by isolated results. Correct parts can exchange incorrect information or be connected incorrectly.
-    6. Repeat the failed check and relevant connected checks, recording whether the expected behaviour is now observed and whether other behaviour has been affected.
+??? success "Check your answer — understanding questions" 1. Controlled conditions and fewer interacting parts reduce the possible sources of a mismatch. 2. It can reveal a device, connection or configuration problem before that failure is mistaken for a software defect. 3. The software may correctly process values that are missing, incorrect or unsuitable for the intended task. The input still needs to meet its requirements. 4. Mismatched field names, types, formats or error responses between connected parts; for example, `places` being sent where `quantity` is required. 5. Interactions and complete user outcomes are not established by isolated results. Correct parts can exchange incorrect information or be connected incorrectly. 6. Repeat the failed check and relevant connected checks, recording whether the expected behaviour is now observed and whether other behaviour has been affected.
 
 ## Revision checklist
 
@@ -271,14 +265,14 @@ This is a useful progression, not a claim that development happens only once in 
 - I can explain why integration and complete-service checks remain necessary.
 - I can describe correction and retesting as a repeated process.
 
-[![Open the revision reference](../../assets/icons/revision_lists_256x40.svg)](../../ca102-intro-to-programming/2-12-testing/2-12-1-1-testing-components.md)
+[![Open the revision reference](../../assets/icons/revision_lists_256x40.svg){width="256"}](../../ca102-intro-to-programming/2-12-testing/2-12-1-1-testing-components.md)
 
 [Revision reference: testing methods](../../ca102-intro-to-programming/2-12-testing/2-12-2-1-testing-methods.md)
 
 ## Source basis
 
-Pearson. (2025). *T Level Technical Qualification in Digital Software Development (Level 3)* (Version 1.0), item 2.12.1.1 within 2.12.1 Testing components, printed p. 18, PDF p. 27.
+Pearson. (2025). _T Level Technical Qualification in Digital Software Development (Level 3)_ (Version 1.0), item 2.12.1.1 within 2.12.1 Testing components, printed p. 18, PDF p. 27.
 
-Pearson. (n.d.). *Guide to content depth: Core component*, guidance for 2.12.1.1.
+Pearson. (n.d.). _Guide to content depth: Core component_, guidance for 2.12.1.1.
 
 The specification establishes the scope; the depth guide clarifies the reasons for checking individual components before integration. Scenarios, examples and questions are original teaching material, not official assessment questions.

@@ -1,13 +1,18 @@
-# 2.9.4  
-
+# 2.9.4
 
 ![Retained](../../assets/icons/retained.svg){ width="256" }  
 This content was covered in the old specification as topic(s) in 2.8  
-If you have access to the textbooks, you can use those resources to enhance your understanding.  
+If you have access to the textbooks, you can use those resources to enhance your understanding.
 
 # 2.9.4 Determine the order of actions
 
 This section covers how the order of actions is determined to improve execution efficiency and memory usage in digital software development.
+
+[![Taxtook resource](../../assets/icons/textbook_page.svg){width="256"}](../../textbook/ca02/2-9-4-order-of-actions-learn.md)
+
+This section covers linear search and binary search algorithms, how each operates, and when they are applied in digital software development.
+
+![Revision](../../assets/icons/revision_lists_256x40.svg){width="256"}
 
 ## Ordering actions within processes
 
@@ -17,25 +22,25 @@ Determining the order of actions involves arranging program steps so operations 
 
 It is used to:
 
-- reduce unnecessary processing  
-- minimise repeated operations  
-- control when values are stored or released  
-- improve overall program performance  
+- reduce unnecessary processing
+- minimise repeated operations
+- control when values are stored or released
+- improve overall program performance
 
 ### Benefits
 
-- improves execution time  
-- reduces memory usage  
-- supports predictable program behaviour  
-- improves scalability of solutions  
-- assists maintainability through structured flow  
+- improves execution time
+- reduces memory usage
+- supports predictable program behaviour
+- improves scalability of solutions
+- assists maintainability through structured flow
 
 ### Drawbacks
 
-- requires detailed understanding of program logic  
-- optimisation may reduce code readability  
-- changes to action order can affect program outcomes  
-- increases design complexity  
+- requires detailed understanding of program logic
+- optimisation may reduce code readability
+- changes to action order can affect program outcomes
+- increases design complexity
 
 ---
 
@@ -47,13 +52,13 @@ Ordering actions so prerequisite steps occur first prevents wasted processing an
 
 ### Benefits
 
-- reduces runtime delays  
-- supports responsive systems  
-- improves throughput of processes  
+- reduces runtime delays
+- supports responsive systems
+- improves throughput of processes
 
 ### Drawbacks
 
-- performance tuning increases development effort  
+- performance tuning increases development effort
 
 ---
 
@@ -65,13 +70,13 @@ Action order controls when variables and data structures are created and discard
 
 ### Benefits
 
-- minimises peak memory usage  
-- supports operation on constrained systems  
-- improves scalability  
+- minimises peak memory usage
+- supports operation on constrained systems
+- improves scalability
 
 ### Drawbacks
 
-- memory optimisation may restrict flexibility  
+- memory optimisation may restrict flexibility
 
 ---
 
@@ -83,11 +88,11 @@ i. complexity of program logic
 ii. number of dependent actions  
 iii. performance requirements  
 iv. available memory resources  
-v. developer experience  
+v. developer experience
 
 Determining the order of actions is suitable for improving performance and resource use, but increases design complexity and may reduce readability.
 
 ---
 
 !!! tip "Exam tip"
-    Marks are awarded for linking action order to execution time and memory use. Avoid stating that steps are “optimised” — explain how ordering reduces processing and resource consumption.
+Marks are awarded for linking action order to execution time and memory use. Avoid stating that steps are “optimised” — explain how ordering reduces processing and resource consumption.

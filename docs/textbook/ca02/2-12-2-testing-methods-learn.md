@@ -5,10 +5,10 @@ description: Understand, select and apply testing methods, considering their pur
 
 # 2.12.2 Testing methods
 
-[![Open the revision reference](../../assets/icons/revision_lists_256x40.svg)](../../ca102-intro-to-programming/2-12-testing/2-12-2-1-testing-methods.md)
+[![Open the revision reference](../../assets/icons/revision_lists_256x40.svg){width="256"}](../../ca102-intro-to-programming/2-12-testing/2-12-2-1-testing-methods.md)
 
 !!! info "Learn and practise"
-    Read the explanations and **Worked examples**, then complete **Your turn** before opening **Check your answer**.
+Read the explanations and **Worked examples**, then complete **Your turn** before opening **Check your answer**.
 
     Revisit [Testing components](2-12-1-testing-components-learn.md) to review why individual parts and the complete service both need checking.
 
@@ -36,7 +36,7 @@ A testing method provides an approach to investigating a solution. Methods are n
 For example, a test can check a connection between components, use a boundary value and be designed without reading the source code. It therefore combines integration, boundary and closed box approaches.
 
 !!! note "Evidence makes a test useful"
-    State the requirement or question, prepare the environment and inputs, describe the procedure, and identify the expected result before execution. Record actual evidence and compare it with that expectation. A procedure written on paper is a proposed test; it is not evidence that the software has passed.
+State the requirement or question, prepare the environment and inputs, describe the procedure, and identify the expected result before execution. Record actual evidence and compare it with that expectation. A procedure written on paper is a proposed test; it is not evidence that the software has passed.
 
 ## Concept testing
 
@@ -51,7 +51,7 @@ For the activity centre, staff could try a booking-screen prototype and discuss 
 - **When used:** early development, or when evaluating a substantial proposed change.
 
 !!! example "Worked example — testing a booking concept"
-    Give reception staff a prototype showing how they would move a booking to another session. Ask them to demonstrate the steps and explain whether the proposed process meets their operational needs.
+Give reception staff a prototype showing how they would move a booking to another session. Ask them to demonstrate the steps and explain whether the proposed process meets their operational needs.
 
     Record missing information and workflow problems. A favourable response supports the proposed concept, but does not prove that a database update or payment transfer will work.
 
@@ -66,7 +66,7 @@ For the activity centre, staff could try a booking-screen prototype and discuss 
 - **When used:** while developing or changing individual software components, and during later repeated checking.
 
 !!! example "Worked example — checking a calculation unit"
-    Call a fee function with three places at £8 each. The expected return value is `24`.
+Call a fee function with three places at £8 each. The expected return value is `24`.
 
     Compare the actual return value with `24`. This checks the calculation for those inputs. It does not establish that the booking screen sends quantity `3` or that the database saves the result correctly.
 
@@ -81,7 +81,7 @@ For the activity centre, staff could try a booking-screen prototype and discuss 
 - **When used:** when a requirement defines limits for values, sizes, counts or similar conditions.
 
 !!! example "Worked example — an inclusive age range"
-    The requirement is: **accept an integer age from 16 through 65 inclusive**. Values outside that range must be rejected.
+The requirement is: **accept an integer age from 16 through 65 inclusive**. Values outside that range must be rejected.
 
     | Input age | Position relative to a limit | Expected result |
     |---|---|---|
@@ -107,7 +107,7 @@ For the activity centre, staff could try a booking-screen prototype and discuss 
 - **When used:** as components are connected or their interfaces change.
 
 !!! example "Worked example — a screen connects to storage"
-    Submit a booking with session `S104` and quantity `3`. Retrieve the saved record and compare both fields with the submitted values.
+Submit a booking with session `S104` and quantity `3`. Retrieve the saved record and compare both fields with the submitted values.
 
     A correct fee-function unit test cannot establish that this connection works. The screen might send the wrong field name, or the storage component might receive a different quantity.
 
@@ -122,7 +122,7 @@ For the activity centre, staff could try a booking-screen prototype and discuss 
 - **When used:** when checking performance requirements during development and before deployment, and after relevant changes.
 
 !!! example "Worked example — a measurable response requirement"
-    The agreed requirement is that at least 95% of booking submissions complete within two seconds under a defined workload of 100 concurrent users.
+The agreed requirement is that at least 95% of booking submissions complete within two seconds under a defined workload of 100 concurrent users.
 
     Run the specified workload in a representative test environment. Record individual response times and calculate the proportion meeting the two-second limit. Record errors as well; a rapid error response is not evidence of a successful booking.
 
@@ -139,7 +139,7 @@ For the activity centre, staff could try a booking-screen prototype and discuss 
 - **When used:** once a usable integrated system or substantial integrated release is available.
 
 !!! example "Worked example — the complete booking workflow"
-    Select a session, book three £8 places, save the booking, display confirmation and retrieve the attendance list.
+Select a session, book three £8 places, save the booking, display confirmation and retrieve the attendance list.
 
     Expected evidence includes a £24 fee, one correct saved booking and the booking appearing once on the correct session list. Also check specified failure behaviour, such as avoiding a success message when saving fails.
 
@@ -154,7 +154,7 @@ For the activity centre, staff could try a booking-screen prototype and discuss 
 - **When used:** when deciding whether a release or deliverable is acceptable, including staged deliveries where appropriate.
 
 !!! example "Worked example — checking an agreed outcome"
-    An acceptance criterion requires reception staff to retrieve the correct attendance list for a selected session, including confirmed bookings only.
+An acceptance criterion requires reception staff to retrieve the correct attendance list for a selected session, including confirmed bookings only.
 
     Ask the stakeholder to perform that task using controlled records containing both confirmed and cancelled bookings. Compare the list with the agreed expected contents and record the decision.
 
@@ -171,7 +171,7 @@ For the activity centre, staff could try a booking-screen prototype and discuss 
 - **When used:** with early designs, prototypes and working versions as the user experience develops.
 
 !!! example "Worked example — observing a customer task"
-    Ask a representative user to change a booking date without coaching. Observe whether they find the control, understand the confirmation and complete the intended change.
+Ask a representative user to change a booking date without coaching. Observe whether they find the control, understand the confirmation and complete the intended change.
 
     Record difficulties and task outcomes. Asking only whether the colours are attractive would not establish that the workflow is usable. A system can pass a functional check while users still struggle to operate it.
 
@@ -186,7 +186,7 @@ For the activity centre, staff could try a booking-screen prototype and discuss 
 - **When used:** after changes to code, configuration, dependencies or other relevant parts of the solution.
 
 !!! example "Worked example — a pricing change affects refunds"
-    After adding a new discount rule, check that rule directly. Then repeat relevant existing fee, refund and confirmation checks.
+After adding a new discount rule, check that rule directly. Then repeat relevant existing fee, refund and confirmation checks.
 
     Correct discounted fees do not establish that refunds remain correct. Retesting the changed feature and checking for unintended effects serve related but distinct purposes.
 
@@ -201,7 +201,7 @@ For the activity centre, staff could try a booking-screen prototype and discuss 
 - **When used:** when checking capacity and resilience requirements, particularly before periods of heavy use or after substantial changes.
 
 !!! example "Worked example — bookings open at nine o'clock"
-    **Load:** simulate the agreed peak workload of 100 concurrent users and measure response times, completed bookings and errors.
+**Load:** simulate the agreed peak workload of 100 concurrent users and measure response times, completed bookings and errors.
 
     **Stress:** increase demand beyond the expected peak in controlled steps. Observe where requirements cease to be met, whether failures are handled as specified, and whether service recovers after demand falls.
 
@@ -220,7 +220,7 @@ Load and stress testing overlap with performance testing, but their focus is the
 - **When used:** wherever observable behaviour can be compared with expectations, from individual components to complete services.
 
 !!! example "Worked example — use the requirement"
-    Without reading the validation code, submit ages `15`, `16`, `65` and `66`. Expect rejection, acceptance, acceptance and rejection respectively.
+Without reading the validation code, submit ages `15`, `16`, `65` and `66`. Expect rejection, acceptance, acceptance and rejection respectively.
 
     This combines closed box design with boundary testing. Closed box does not mean testing without understanding the requirements.
 
@@ -235,7 +235,7 @@ Load and stress testing overlap with performance testing, but their focus is the
 - **When used:** when source code or equivalent internal information is available and structural coverage needs investigation.
 
 !!! example "Worked example — use the decisions in the code"
-    Consider this simplified function, which assumes its input is an integer:
+Consider this simplified function, which assumes its input is an integer:
 
     ```python
     def age_allowed(age):
@@ -251,23 +251,23 @@ Load and stress testing overlap with performance testing, but their focus is the
     Boundary checks such as `16` and `65` remain useful for confirming the requirement. The same input can support more than one testing purpose. These tests do not establish handling of non-integer input.
 
 !!! warning "Common mistake — open box means changing the code until a test passes"
-    Open box describes using internal knowledge to design checks. Correcting a fault is development work; the method still needs expected results and evidence.
+Open box describes using internal knowledge to design checks. Correcting a fault is development work; the method still needs expected results and evidence.
 
 ## Distinguish commonly confused methods
 
-| Methods | Difference in the question being asked |
-|---|---|
-| Unit and integration | Does this part work separately, or do connected parts exchange information correctly? |
-| Integration and system | Does a connection work, or does the complete integrated system meet its requirements? |
-| System and acceptance | Does the system satisfy system requirements, or is it acceptable against agreed stakeholder criteria? |
-| Acceptance and usability | Does it meet agreed acceptance criteria, or can intended users operate it effectively? Usability criteria may contribute to acceptance. |
-| Performance and load/stress | What measured performance is achieved, and how does behaviour change under defined or excessive demand? |
-| Closed box and open box | Are tests designed from observable requirements or internal structure? Both need expected behaviour. |
+| Methods                     | Difference in the question being asked                                                                                                  |
+| --------------------------- | --------------------------------------------------------------------------------------------------------------------------------------- |
+| Unit and integration        | Does this part work separately, or do connected parts exchange information correctly?                                                   |
+| Integration and system      | Does a connection work, or does the complete integrated system meet its requirements?                                                   |
+| System and acceptance       | Does the system satisfy system requirements, or is it acceptable against agreed stakeholder criteria?                                   |
+| Acceptance and usability    | Does it meet agreed acceptance criteria, or can intended users operate it effectively? Usability criteria may contribute to acceptance. |
+| Performance and load/stress | What measured performance is achieved, and how does behaviour change under defined or excessive demand?                                 |
+| Closed box and open box     | Are tests designed from observable requirements or internal structure? Both need expected behaviour.                                    |
 
 ## Your turn
 
 !!! question "Your turn — apply testing methods"
-    **A. Run a small check**
+**A. Run a small check**
 
     Copy the `age_allowed` function into Python. Call it separately with `15, 16, 17, 64, 65, 66` and compare each return value with the expected results in the boundary table. Record actual results and pass/fail decisions. Explain how your work uses unit, boundary and closed box testing. Use the code to identify its three return paths as an open box exercise.
 
@@ -290,7 +290,7 @@ Load and stress testing overlap with performance testing, but their focus is the
     A developer reports that every internal branch was exercised and concludes that the solution must meet every user requirement. Explain why further checks are needed.
 
 ??? success "Check your answer — apply testing methods"
-    **A. Expected results**
+**A. Expected results**
 
     | Age | Expected return |
     |---|---|
@@ -329,14 +329,7 @@ Load and stress testing overlap with performance testing, but their focus is the
 6. What distinguishes stress testing from testing under expected load?
 7. What information is used to design closed box and open box checks?
 
-??? success "Check your answer — understanding questions"
-    1. Methods describe different features of a test, such as its scope, purpose and design basis. An integration check can also use boundary inputs and a closed box approach.
-    2. Connections, real dependencies and complete user outcomes remain unproven.
-    3. Outside values check rejection near the transition; at-limit values check whether inclusive or exclusive limits are implemented correctly.
-    4. Acceptance evaluates agreed stakeholder criteria; usability investigates how intended users complete tasks. Usability can be one acceptance consideration.
-    5. A change can unintentionally affect previously working behaviour elsewhere.
-    6. Stress testing goes beyond expected operating limits or constrains resources to investigate limits, failure and recovery.
-    7. Closed box uses observable requirements and inputs/outputs; open box uses internal structure as well as expected behaviour.
+??? success "Check your answer — understanding questions" 1. Methods describe different features of a test, such as its scope, purpose and design basis. An integration check can also use boundary inputs and a closed box approach. 2. Connections, real dependencies and complete user outcomes remain unproven. 3. Outside values check rejection near the transition; at-limit values check whether inclusive or exclusive limits are implemented correctly. 4. Acceptance evaluates agreed stakeholder criteria; usability investigates how intended users complete tasks. Usability can be one acceptance consideration. 5. A change can unintentionally affect previously working behaviour elsewhere. 6. Stress testing goes beyond expected operating limits or constrains resources to investigate limits, failure and recovery. 7. Closed box uses observable requirements and inputs/outputs; open box uses internal structure as well as expected behaviour.
 
 ## Revision checklist
 
@@ -351,14 +344,14 @@ Load and stress testing overlap with performance testing, but their focus is the
 - I can apply methods, record actual evidence and interpret mismatches.
 - I can explain why methods overlap and why passing tests does not prove absence of all faults.
 
-[![Open the revision reference](../../assets/icons/revision_lists_256x40.svg)](../../ca102-intro-to-programming/2-12-testing/2-12-2-1-testing-methods.md)
+[![Open the revision reference](../../assets/icons/revision_lists_256x40.svg){width="256"}](../../ca102-intro-to-programming/2-12-testing/2-12-2-1-testing-methods.md)
 
 [Revisit Testing components](2-12-1-testing-components-learn.md) · [Revision reference: automation methods](../../ca102-intro-to-programming/2-12-testing/2-12-3-1-automation-methods.md)
 
 ## Source basis
 
-Pearson. (2025). *T Level Technical Qualification in Digital Software Development (Level 3)* (Version 1.0), 2.12.2 Testing methods, items 2.12.2.1–2.12.2.2, printed pp. 18–19, PDF pp. 27–28.
+Pearson. (2025). _T Level Technical Qualification in Digital Software Development (Level 3)_ (Version 1.0), 2.12.2 Testing methods, items 2.12.2.1–2.12.2.2, printed pp. 18–19, PDF pp. 27–28.
 
-Pearson. (n.d.). *Guide to content depth: Core component*, guidance for 2.12.2.1–2.12.2.2.
+Pearson. (n.d.). _Guide to content depth: Core component_, guidance for 2.12.2.1–2.12.2.2.
 
 The specification establishes scope; the depth guide clarifies explanation and application. Scenarios, questions and test procedures are original teaching material, not official assessment questions. Proposed tests and expected results are not claims of execution against a booking service.

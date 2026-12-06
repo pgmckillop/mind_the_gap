@@ -242,7 +242,7 @@ An odd-sized list can split into parts of different sizes, such as three values 
 - I can give a suitable use for each algorithm.
 - I can check that a sorted result preserves all original values.
 
-[![Open the sorting revision reference](../../assets/icons/revision_lists_256x40.svg)](../../ca102-intro-to-programming/2-11-common-algorithms/2-11-2-sorting.md)
+[![Open the sorting revision reference](../../assets/icons/revision_lists_256x40.svg){width="256"}](../../ca102-intro-to-programming/2-11-common-algorithms/2-11-2-sorting.md)
 
 [Return to the searching learning page](2-11-1-searching-learn.md)
 

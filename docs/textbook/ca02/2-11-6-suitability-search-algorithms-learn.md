@@ -269,7 +269,7 @@ For each situation, recommend a searching approach. Give a reason linked to the 
 - I can connect inspection counts to a recommendation without inventing a timing ratio.
 - I can justify my choice and explain a condition that could change it.
 
-[![Open the revision reference](../../assets/icons/revision_lists_256x40.svg)](../../ca102-intro-to-programming/2-11-common-algorithms/2-11-6-suitability-search-algorithms.md)
+[![Open the revision reference](../../assets/icons/revision_lists_256x40.svg){width="256"}](../../ca102-intro-to-programming/2-11-common-algorithms/2-11-6-suitability-search-algorithms.md)
 
 [Revisit Best, worst and average cases](2-11-5-best-worst-average-cases-learn.md) · [Revision reference: sort suitability](../../ca102-intro-to-programming/2-11-common-algorithms/2-11-7-suitability-sort-algorithms.md)
 

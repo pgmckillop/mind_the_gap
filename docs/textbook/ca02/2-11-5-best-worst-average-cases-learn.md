@@ -309,7 +309,7 @@ These descriptions concern processing work. They do not imply exact elapsed time
 - I can distinguish comparison counts from swaps, shifts and execution time.
 - I can reason about these cases without using Big O notation.
 
-[![Open the revision reference](../../assets/icons/revision_lists_256x40.svg)](../../ca102-intro-to-programming/2-11-common-algorithms/2-11-5-choosing-algorithms.md)
+[![Open the revision reference](../../assets/icons/revision_lists_256x40.svg){width="256"}](../../ca102-intro-to-programming/2-11-common-algorithms/2-11-5-choosing-algorithms.md)
 
 [Revisit Comparison metrics](2-11-4-metrics-compare-algorithms-learn.md) · [Revision reference: search suitability](../../ca102-intro-to-programming/2-11-common-algorithms/2-11-6-suitability-search-algorithms.md)
 

@@ -248,7 +248,7 @@ If you exclude copying from a timing measurement, prepare equivalent copies befo
 - I can explain the value of repeated timings and stated measurement boundaries.
 - I can justify a decision using both time and memory constraints.
 
-[![Open the revision reference](../../assets/icons/revision_lists_256x40.svg)](../../ca102-intro-to-programming/2-11-common-algorithms/2-11-4-metrics-compare-algorithms.md)
+[![Open the revision reference](../../assets/icons/revision_lists_256x40.svg){width="256"}](../../ca102-intro-to-programming/2-11-common-algorithms/2-11-4-metrics-compare-algorithms.md)
 
 [Revisit Benefits and drawbacks](2-11-3-benefits-drawbacks-learn.md) · [Revision reference: best, worst and average cases](../../ca102-intro-to-programming/2-11-common-algorithms/2-11-5-choosing-algorithms.md)
 

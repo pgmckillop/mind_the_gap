@@ -204,7 +204,7 @@ For each situation, select a reasonable algorithm from the five studied. Explain
 - I can state implementation assumptions, including early stopping and temporary merge storage.
 - I can explain a trade-off without claiming that one algorithm is always best.
 
-[![Open the revision reference](../../assets/icons/revision_lists_256x40.svg)](../../ca102-intro-to-programming/2-11-common-algorithms/2-11-3-analysis-search-sort.md)
+[![Open the revision reference](../../assets/icons/revision_lists_256x40.svg){width="256"}](../../ca102-intro-to-programming/2-11-common-algorithms/2-11-3-analysis-search-sort.md)
 
 [Revisit Searching](2-11-1-searching-learn.md) · [Revisit Sorting](2-11-2-sorting-learn.md)
 

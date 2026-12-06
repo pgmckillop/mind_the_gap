@@ -253,7 +253,7 @@ For each situation, recommend an algorithm from **bubble sort**, **insertion sor
 - I can compare a plausible alternative and state a limitation.
 - I can recognise when available evidence does not establish a feasible choice.
 
-[![Open the revision reference](../../assets/icons/revision_lists_256x40.svg)](../../ca102-intro-to-programming/2-11-common-algorithms/2-11-7-suitability-sort-algorithms.md)
+[![Open the revision reference](../../assets/icons/revision_lists_256x40.svg){width="256"}](../../ca102-intro-to-programming/2-11-common-algorithms/2-11-7-suitability-sort-algorithms.md)
 
 [Revisit Search suitability](2-11-6-suitability-search-algorithms-learn.md) · [Revisit Sorting](2-11-2-sorting-learn.md)
 

@@ -5,10 +5,10 @@ description: Select and create valid, invalid, boundary and erroneous test data,
 
 # 2.12.4 Test data and test plan
 
-[![Open the revision reference](../../assets/icons/revision_lists_256x40.svg)](../../ca102-intro-to-programming/2-12-testing/2-12-4-test-data-plan.md)
+[![Open the revision reference](../../assets/icons/revision_lists_256x40.svg){width="256"}](../../ca102-intro-to-programming/2-12-testing/2-12-4-test-data-plan.md)
 
 !!! info "Learn and practise"
-    Read the explanations and **Worked examples**, then complete **Your turn** before opening **Check your answer**.
+Read the explanations and **Worked examples**, then complete **Your turn** before opening **Check your answer**.
 
     Revisit [Testing methods](2-12-2-testing-methods-learn.md) for boundary testing and [Automation](2-12-3-automation-learn.md) for repeating checks with supplied inputs and expectations.
 
@@ -49,19 +49,19 @@ No small collection proves that every possible fault is absent. Select a range o
 
 ### Explanation
 
-| Type | Meaning | Purpose and appropriate use |
-|---|---|---|
-| Valid | Meets the stated input rules. | Check that acceptable inputs produce the required behaviour. Include ordinary permitted values as well as permitted limits. |
-| Invalid | Violates one or more stated input rules. | Check that unacceptable input is rejected or otherwise handled as specified. |
-| Boundary | Lies at or close to a limit or transition. | Check behaviour where a small change in input can change the expected outcome. |
-| Erroneous | Wrong or inappropriate for the expected input, such as text supplied where an integer is required. | Check handling of inappropriate input and relevant error conditions. |
+| Type      | Meaning                                                                                            | Purpose and appropriate use                                                                                                 |
+| --------- | -------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------- |
+| Valid     | Meets the stated input rules.                                                                      | Check that acceptable inputs produce the required behaviour. Include ordinary permitted values as well as permitted limits. |
+| Invalid   | Violates one or more stated input rules.                                                           | Check that unacceptable input is rejected or otherwise handled as specified.                                                |
+| Boundary  | Lies at or close to a limit or transition.                                                         | Check behaviour where a small change in input can change the expected outcome.                                              |
+| Erroneous | Wrong or inappropriate for the expected input, such as text supplied where an integer is required. | Check handling of inappropriate input and relevant error conditions.                                                        |
 
 These descriptions can overlap. Boundary data may be valid or invalid. Erroneous input is also invalid when it violates the stated rules. The specification lists the four types without requiring them to be mutually exclusive.
 
 On this page, **invalid** includes any input that violates the rule, while **erroneous** highlights an inappropriate kind of input. State the rule and explain the selection rather than relying on the category label alone.
 
 !!! warning "Common mistake — a boundary value must be invalid"
-    For an inclusive range of 16–65, `16` and `65` are valid boundary values. `15` and `66` are invalid values immediately outside the boundaries.
+For an inclusive range of 16–65, `16` and `65` are valid boundary values. `15` and `66` are invalid values immediately outside the boundaries.
 
 ## Valid test data
 
@@ -72,7 +72,7 @@ Valid inputs satisfy the rules for the field or operation. They help establish t
 For the age range, `30` is an ordinary valid integer. It is useful for checking the normal accepted path, but it does not test either limit.
 
 !!! example "Worked example — a valid booking quantity"
-    A requirement allows integer quantities from one through six, at £8 per place. Quantity `3` is valid, and its expected fee is £24.
+A requirement allows integer quantities from one through six, at £8 per place. Quantity `3` is valid, and its expected fee is £24.
 
     The check should establish both acceptance and the correct calculation. Merely observing that no error message appears would leave the calculation unchecked.
 
@@ -87,7 +87,7 @@ Invalid data breaches a stated requirement. For an age field restricted to integ
 The expected outcome must say what rejection means. Depending on the requirement, the application might display a message, return a failure result or refuse to save the record. Do not invent additional behaviour that has not been specified.
 
 !!! example "Worked example — reject without creating a record"
-    Suppose a booking requirement states that an out-of-range age must produce a validation message and must not create a booking.
+Suppose a booking requirement states that an out-of-range age must produce a validation message and must not create a booking.
 
     Submit age `10`, with all other fields valid. Check the message **and** confirm that no booking was created. Seeing a message alone would not establish the second part of the requirement.
 
@@ -98,7 +98,7 @@ The expected outcome must say what rejection means. Depending on the requirement
 Boundary inputs focus on limits and nearby values. For an integer range, a useful set includes the limit itself and the integer immediately on either side. This can reveal incorrect comparison operators and off-by-one errors.
 
 !!! example "Worked example — both ends of an age range"
-    Requirement: accept integer ages **16 through 65 inclusive**.
+Requirement: accept integer ages **16 through 65 inclusive**.
 
     | Input | Classification | Expected range decision |
     |---|---|---|
@@ -122,14 +122,14 @@ Erroneous input is inappropriate for the expected field or operation. Supplying 
 The test must specify the input representation. A numeric-looking string such as `"16"` is text, but a form may intentionally accept text and convert it. Whether that input is permitted depends on the interface requirement.
 
 !!! example "Worked example — inappropriate input type"
-    A function accepts integer arguments only. Other types must return `False` without raising an unhandled exception.
+A function accepts integer arguments only. Other types must return `False` without raising an unhandled exception.
 
     Supply the string `"sixteen"`. The expected result is `False`, with execution continuing normally. Record an exception if one occurs; do not record only that the input was rejected.
 
     This check investigates type handling. It does not replace testing the allowed integer range.
 
 !!! warning "Common mistake — a plausible value proves factual accuracy"
-    A valid age can still be the wrong age for a person. These checks establish compliance with input rules, not the truth of every entered fact.
+A valid age can still be the wrong age for a person. These checks establish compliance with input rules, not the truth of every entered fact.
 
 ## Create data from the requirement
 
@@ -152,13 +152,13 @@ A **test plan** is a systematic record of the checks to be carried out and their
 
 The specification identifies five elements:
 
-| Required element | What to record | Why it matters |
-|---|---|---|
-| Identify tests to be carried out | The particular behaviour and check, expressed clearly. | Makes the intended coverage visible. |
-| Describe each test's purpose | Why the check is needed. | Explains the requirement or risk being investigated. |
-| Identify test data | Exact inputs and relevant starting conditions. | Allows someone to reproduce the check. |
-| Describe expected results | The observable outcome required before the test is run. | Provides the basis for judging the result. |
-| Record actual results | What was observed during execution. | Supplies evidence rather than a prediction. |
+| Required element                 | What to record                                          | Why it matters                                       |
+| -------------------------------- | ------------------------------------------------------- | ---------------------------------------------------- |
+| Identify tests to be carried out | The particular behaviour and check, expressed clearly.  | Makes the intended coverage visible.                 |
+| Describe each test's purpose     | Why the check is needed.                                | Explains the requirement or risk being investigated. |
+| Identify test data               | Exact inputs and relevant starting conditions.          | Allows someone to reproduce the check.               |
+| Describe expected results        | The observable outcome required before the test is run. | Provides the basis for judging the result.           |
+| Record actual results            | What was observed during execution.                     | Supplies evidence rather than a prediction.          |
 
 Test identifiers, requirement references, status, evidence locations and retest notes are useful supporting fields. They do not replace these five elements.
 
@@ -171,7 +171,7 @@ A plan supports individual component checks and larger workflows. It also makes 
 ## A worked test plan
 
 !!! example "Worked example — plan before execution"
-    The following requirement is specific to this example:
+The following requirement is specific to this example:
 
     **A function must return `True` for integer ages 16–65 inclusive. It must return `False` for other values, including non-integer types, without an unhandled exception.**
 
@@ -197,7 +197,7 @@ A plan supports individual component checks and larger workflows. It also makes 
 An expected result comes from the requirement. An actual result comes from execution. Keep them separate, even when they are identical.
 
 !!! example "Worked example — an illustrative failure and retest"
-    Suppose A3 is executed and the function returns `False` without an exception. The following is a **hypothetical record**, illustrating how to document that observation:
+Suppose A3 is executed and the function returns `False` without an exception. The following is a **hypothetical record**, illustrating how to document that observation:
 
     | Test/run | Expected result | Actual observation | Status and next action |
     |---|---|---|---|
@@ -209,12 +209,12 @@ An expected result comes from the requirement. An actual result comes from execu
 A rejected invalid input can be a pass. If A2 returns `False` without an exception, it matches the requirement. Conversely, accepted invalid input is a failure even though the application appears to complete normally.
 
 !!! warning "Common mistake — copy expected results into actual results"
-    Leave unexecuted tests marked **Not executed**. Do not mark them passed or fabricate evidence. If execution is blocked, record the obstacle so that the gap remains visible.
+Leave unexecuted tests marked **Not executed**. Do not mark them passed or fabricate evidence. If execution is blocked, record the obstacle so that the gap remains visible.
 
 ## Your turn
 
 !!! question "Your turn — create data and a test plan"
-    An equipment-loan function accepts a quantity. Its requirement is:
+An equipment-loan function accepts a quantity. Its requirement is:
 
     **Return `True` for integer quantities from 1 through 6 inclusive. Return `False` for all other values, including other types, without an unhandled exception.**
 
@@ -240,7 +240,7 @@ A rejected invalid input can be a pass. If A2 returns `False` without an excepti
     Correct the implementation to meet the stated requirement. Record retest results separately and explain why you should repeat more than the single check that first failed.
 
 ??? success "Check your answer — test data and plan"
-    **A and B. A suitable planned set**
+**A and B. A suitable planned set**
 
     | ID and test | Purpose | Data and classification | Expected result | Actual result before execution |
     |---|---|---|---|---|
@@ -284,14 +284,7 @@ A rejected invalid input can be a pass. If A2 returns `False` without an excepti
 6. Why can rejection be a passed test?
 7. Why retain an original failure after a successful retest?
 
-??? success "Check your answer — understanding questions"
-    1. Whether the input meets or breaches the stated rules; classification depends on the requirement.
-    2. Boundary describes position relative to a limit. A value there can be either permitted or prohibited.
-    3. Integer `16` and string `"16"` are different inputs; conversion and acceptance depend on the interface rules.
-    4. Identify tests, describe purposes, identify test data, describe expected results and record actual results.
-    5. Set expectations from requirements before execution. Record actual outcomes from observation during execution.
-    6. Rejection is a pass when rejection is the required outcome and the specified handling occurs.
-    7. It preserves evidence of what failed, what changed and what the retest established.
+??? success "Check your answer — understanding questions" 1. Whether the input meets or breaches the stated rules; classification depends on the requirement. 2. Boundary describes position relative to a limit. A value there can be either permitted or prohibited. 3. Integer `16` and string `"16"` are different inputs; conversion and acceptance depend on the interface rules. 4. Identify tests, describe purposes, identify test data, describe expected results and record actual results. 5. Set expectations from requirements before execution. Record actual outcomes from observation during execution. 6. Rejection is a pass when rejection is the required outcome and the specified handling occurs. 7. It preserves evidence of what failed, what changed and what the retest established.
 
 ## Revision checklist
 
@@ -305,14 +298,14 @@ A rejected invalid input can be a pass. If A2 returns `False` without an excepti
 - I can judge pass/fail against the expectation, not the apparent success of an action.
 - I can explain when a test plan is used and how it supports retesting.
 
-[![Open the revision reference](../../assets/icons/revision_lists_256x40.svg)](../../ca102-intro-to-programming/2-12-testing/2-12-4-test-data-plan.md)
+[![Open the revision reference](../../assets/icons/revision_lists_256x40.svg){width="256"}](../../ca102-intro-to-programming/2-12-testing/2-12-4-test-data-plan.md)
 
 [Revisit Testing components](2-12-1-testing-components-learn.md) · [Revisit Testing methods](2-12-2-testing-methods-learn.md) · [Revisit Automation](2-12-3-automation-learn.md)
 
 ## Source basis
 
-Pearson. (2025). *T Level Technical Qualification in Digital Software Development (Level 3)* (Version 1.0), 2.12.4 Test data and test plan, items 2.12.4.1–2.12.4.3, printed p. 19, PDF p. 28.
+Pearson. (2025). _T Level Technical Qualification in Digital Software Development (Level 3)_ (Version 1.0), 2.12.4 Test data and test plan, items 2.12.4.1–2.12.4.3, printed p. 19, PDF p. 28.
 
-Pearson. (n.d.). *Guide to content depth: Core component*, guidance for 2.12.4.1–2.12.4.3.
+Pearson. (n.d.). _Guide to content depth: Core component_, guidance for 2.12.4.1–2.12.4.3.
 
 The specification establishes scope; the depth guide clarifies selection, creation and systematic recording. Scenarios, code and questions are original teaching material, not official assessment questions. Planned and hypothetical records are labelled separately from results students obtain by execution.

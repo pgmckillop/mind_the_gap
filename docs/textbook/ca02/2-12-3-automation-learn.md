@@ -5,10 +5,10 @@ description: Explain the purpose and appropriate use of macros, scripts and func
 
 # 2.12.3 Automation
 
-[![Open the revision reference](../../assets/icons/revision_lists_256x40.svg)](../../ca102-intro-to-programming/2-12-testing/2-12-3-1-automation-methods.md)
+[![Open the revision reference](../../assets/icons/revision_lists_256x40.svg){width="256"}](../../ca102-intro-to-programming/2-12-testing/2-12-3-1-automation-methods.md)
 
 !!! info "Learn and practise"
-    Read the explanations and **Worked examples**, then complete **Your turn** before opening **Check your answer**.
+Read the explanations and **Worked examples**, then complete **Your turn** before opening **Check your answer**.
 
     Revisit [Testing methods](2-12-2-testing-methods-learn.md) to review regression, unit and other testing purposes. Automation can support these methods; it does not replace deciding what needs testing.
 
@@ -34,16 +34,16 @@ Repeating every action by hand takes time and makes omissions possible. Automati
 
 **Automation** uses recorded actions, instructions or tools to carry out tasks with reduced manual intervention. In testing, it can prepare data, perform actions, compare results with expectations and record evidence.
 
-| Benefit | How it can help | Important condition |
-|---|---|---|
-| Efficiency | Repeats routine work without someone performing every action. | The saving must justify setup and maintenance effort. |
-| Consistency | Follows the same defined procedure on repeated runs. | The procedure must remain appropriate when the system changes. |
-| Accuracy of routine execution | Reduces some manual entry and comparison mistakes. | Incorrect instructions or expectations can reproduce mistakes automatically. |
-| Repeatability | Reruns relevant checks after changes. | Inputs, environment and starting state must be controlled. |
-| Evidence collection | Records outcomes and failures for investigation. | Records must identify what was checked and what actually happened. |
+| Benefit                       | How it can help                                               | Important condition                                                          |
+| ----------------------------- | ------------------------------------------------------------- | ---------------------------------------------------------------------------- |
+| Efficiency                    | Repeats routine work without someone performing every action. | The saving must justify setup and maintenance effort.                        |
+| Consistency                   | Follows the same defined procedure on repeated runs.          | The procedure must remain appropriate when the system changes.               |
+| Accuracy of routine execution | Reduces some manual entry and comparison mistakes.            | Incorrect instructions or expectations can reproduce mistakes automatically. |
+| Repeatability                 | Reruns relevant checks after changes.                         | Inputs, environment and starting state must be controlled.                   |
+| Evidence collection           | Records outcomes and failures for investigation.              | Records must identify what was checked and what actually happened.           |
 
 !!! warning "Common mistake — automated means correct"
-    Automation follows its instructions. It can submit the wrong data, check the wrong result or overlook a failure. A reliable automated check needs an appropriate procedure and a meaningful comparison with expected behaviour.
+Automation follows its instructions. It can submit the wrong data, check the wrong result or overlook a failure. A reliable automated check needs an appropriate procedure and a meaningful comparison with expected behaviour.
 
 ## Macros
 
@@ -62,7 +62,7 @@ A macro can be a practical choice when the task follows a predictable sequence, 
 Recorded actions can depend on selection, focus, cell positions or the arrangement of controls. If these change, the macro may act on the wrong location. Some macros are more robust because they use named objects or explicit checks, but that depends on their implementation.
 
 !!! example "Worked example — preparing a test-results sheet"
-    A tester repeatedly prepares the same spreadsheet layout before a test session. A macro creates the column headings, formats the expected-result and actual-result columns, and adds a heading for the version under test.
+A tester repeatedly prepares the same spreadsheet layout before a test session. A macro creates the column headings, formats the expected-result and actual-result columns, and adds a heading for the version under test.
 
     **Why automate?** The layout is repetitive and well defined, so replaying the preparation saves routine effort and keeps records consistent.
 
@@ -71,7 +71,7 @@ Recorded actions can depend on selection, focus, cell positions or the arrangeme
     **What does this prove?** Successful preparation proves that the preparation task completed as checked. It does not prove that the software under test passed any test.
 
 !!! warning "Common mistake — replayed clicks are a passed test"
-    A macro that opens a form and presses Submit has performed actions. Unless the outcome is checked, it has not established that the right record was saved or the expected response appeared.
+A macro that opens a form and presses Submit has performed actions. Unless the outcome is checked, it has not established that the right record was saved or the expected response appeared.
 
 ## Scripts
 
@@ -90,7 +90,7 @@ A script is often suitable for repeatable calculations, validation checks and da
 Writing, checking and maintaining the script takes effort. Its expected results may be wrong, and changes to functions, interfaces or data can make old instructions unsuitable. A script's successful completion is not the same as every test passing.
 
 !!! example "Worked example — repeat six age checks"
-    The requirement is to accept integer ages from **16 through 65 inclusive**. This simplified function and script deliberately use integer inputs only. Handling text, missing values and other types requires separate requirements and checks.
+The requirement is to accept integer ages from **16 through 65 inclusive**. This simplified function and script deliberately use integer inputs only. Handling text, missing values and other types requires separate requirements and checks.
 
     ```python
     def age_allowed(age):
@@ -159,7 +159,7 @@ A tool can be useful for repeating important workflows after changes, particular
 Tests require initial setup, controlled data and maintenance. Interface changes can invalidate recorded steps or control identifiers. Timing assumptions can make a check unreliable if it tries to inspect a result before processing has finished. A failure needs investigation: it might originate in the application, test instructions, data or environment.
 
 !!! example "Worked example — a repeatable booking check"
-    The following is a **proposed tool-independent procedure**, not runnable syntax for a particular product and not a claim that a booking service has been tested.
+The following is a **proposed tool-independent procedure**, not runnable syntax for a particular product and not a claim that a booking service has been tested.
 
     | Step | Automated action or check | Purpose |
     |---|---|---|
@@ -177,13 +177,13 @@ Tests require initial setup, controlled data and maintenance. Interface changes 
 
 The categories overlap. A functional testing tool may run scripts, and a macro can contain decision logic. Choose according to the task and available capabilities, rather than assuming each category can do only one thing.
 
-| Task | Reasonable approach | Reason and condition |
-|---|---|---|
-| Recreate a standard spreadsheet layout | Macro | Repetitive application actions; protect existing evidence and control the starting location. |
-| Repeat a function check with many supplied values | Script | Expresses inputs, expectations and comparisons directly. |
-| Repeat a complete booking workflow after changes | Functional testing tool | Coordinates actions and outcome checks across the workflow; needs controlled data and maintained steps. |
-| Explore an unfamiliar failure | Manual investigation, supported by automation where useful | The next action may depend on evidence that has not yet been anticipated. |
-| Observe whether users understand a confirmation | Manual usability observation | Replaying a workflow does not reproduce a person's understanding or confusion. |
+| Task                                              | Reasonable approach                                        | Reason and condition                                                                                    |
+| ------------------------------------------------- | ---------------------------------------------------------- | ------------------------------------------------------------------------------------------------------- |
+| Recreate a standard spreadsheet layout            | Macro                                                      | Repetitive application actions; protect existing evidence and control the starting location.            |
+| Repeat a function check with many supplied values | Script                                                     | Expresses inputs, expectations and comparisons directly.                                                |
+| Repeat a complete booking workflow after changes  | Functional testing tool                                    | Coordinates actions and outcome checks across the workflow; needs controlled data and maintained steps. |
+| Explore an unfamiliar failure                     | Manual investigation, supported by automation where useful | The next action may depend on evidence that has not yet been anticipated.                               |
+| Observe whether users understand a confirmation   | Manual usability observation                               | Replaying a workflow does not reproduce a person's understanding or confusion.                          |
 
 ## Make automation repeatable
 
@@ -202,7 +202,7 @@ Use the following sequence:
 7. Restore test data and repeat relevant checks after changes.
 
 !!! warning "Common mistake — change the expectation to remove a failure"
-    If an expected acceptance becomes an actual rejection, first compare both with the requirement. The application may be wrong, or the test may be wrong. Altering the expectation merely to produce PASS hides the mismatch rather than explaining it.
+If an expected acceptance becomes an actual rejection, first compare both with the requirement. The application may be wrong, or the test may be wrong. Altering the expectation merely to produce PASS hides the mismatch rather than explaining it.
 
 ## Combine automated and manual work
 
@@ -215,7 +215,7 @@ The initial cost also matters. Automating a one-off changing task may require mo
 ## Your turn
 
 !!! question "Your turn — use and evaluate automation"
-    **A. Run the script**
+**A. Run the script**
 
     Run the age-checking script and compare its actual output with the expected output. Then temporarily change the function's lower comparison from `16 <= age` to `16 < age`.
 
@@ -237,7 +237,7 @@ The initial cost also matters. Automating a one-off changing task may require mo
     Identify three improvements and explain the evidence each would provide or protect.
 
 ??? success "Check your answer — automation activities"
-    **A. Script results**
+**A. Script results**
 
     With the correct function, all six cases pass. Changing the lower condition to `16 < age` incorrectly rejects age `16`, producing one failure. The other five supplied cases still match their expectations. Restoring the inclusive comparison returns the failure count to zero.
 
@@ -271,13 +271,7 @@ The initial cost also matters. Automating a one-off changing task may require mo
 5. Why might automation be useful for regression testing?
 6. Give one reason to retain manual testing or observation.
 
-??? success "Check your answer — understanding questions"
-    1. Group or record application actions so a defined sequence can be repeated with less manual effort.
-    2. Prepare inputs, call components, compare actual and expected results, and report mismatches.
-    3. The request may fail or save incorrect data after the click. Check the expected outcome as well as the action.
-    4. Earlier records may alter available capacity, identifiers or other starting conditions, so later runs no longer perform an equivalent check.
-    5. Relevant established checks can be repeated consistently after changes, helping reveal unintended effects.
-    6. Manual investigation can follow unexpected evidence, and usability observation can reveal human difficulties that a scripted workflow does not reproduce.
+??? success "Check your answer — understanding questions" 1. Group or record application actions so a defined sequence can be repeated with less manual effort. 2. Prepare inputs, call components, compare actual and expected results, and report mismatches. 3. The request may fail or save incorrect data after the click. Check the expected outcome as well as the action. 4. Earlier records may alter available capacity, identifiers or other starting conditions, so later runs no longer perform an equivalent check. 5. Relevant established checks can be repeated consistently after changes, helping reveal unintended effects. 6. Manual investigation can follow unexpected evidence, and usability observation can reveal human difficulties that a scripted workflow does not reproduce.
 
 ## Revision checklist
 
@@ -290,14 +284,14 @@ The initial cost also matters. Automating a one-off changing task may require mo
 - I can explain when automation is worth the setup and maintenance effort.
 - I can explain how automation complements manual testing and observation.
 
-[![Open the revision reference](../../assets/icons/revision_lists_256x40.svg)](../../ca102-intro-to-programming/2-12-testing/2-12-3-1-automation-methods.md)
+[![Open the revision reference](../../assets/icons/revision_lists_256x40.svg){width="256"}](../../ca102-intro-to-programming/2-12-testing/2-12-3-1-automation-methods.md)
 
 [Revisit Testing methods](2-12-2-testing-methods-learn.md) · [Revision reference: test data and test plan](../../ca102-intro-to-programming/2-12-testing/2-12-4-test-data-plan.md)
 
 ## Source basis
 
-Pearson. (2025). *T Level Technical Qualification in Digital Software Development (Level 3)* (Version 1.0), 2.12.3 Automation, item 2.12.3.1, printed p. 19, PDF p. 28.
+Pearson. (2025). _T Level Technical Qualification in Digital Software Development (Level 3)_ (Version 1.0), 2.12.3 Automation, item 2.12.3.1, printed p. 19, PDF p. 28.
 
-Pearson. (n.d.). *Guide to content depth: Core component*, guidance for 2.12.3.1.
+Pearson. (n.d.). _Guide to content depth: Core component_, guidance for 2.12.3.1.
 
 The specification establishes scope; the depth guide clarifies appropriate uses, benefits and the relationship with manual processes. Scenarios, code and questions are original teaching material, not official assessment questions. The booking-tool procedure is illustrative and has not been executed against a booking service.
